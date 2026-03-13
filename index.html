@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadil AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="top-nav">
+            <div class="logo-area">
+                <img src="logo.png" alt="Shadil AI Logo" class="logo-img">
+                <span class="logo-text">Shadil AI <small style="font-size: 10px; opacity: 0.5;">v4.0</small></span>
+            </div>
+            <div class="nav-actions">
+                <!-- Model Selector -->
+                <div class="model-selector">
+                    <button class="model-btn active" id="btn-gemini" data-model="gemini" title="Google Gemini 2.5 Flash">
+                        <i class="fa-solid fa-gem"></i>
+                        <span>Gemini</span>
+                    </button>
+                    <button class="model-btn" id="btn-pollinations" data-model="pollinations" title="Pollinations AI (Free)">
+                        <i class="fa-solid fa-seedling"></i>
+                        <span>Pollinations</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main class="chat-area" id="chat-area">
+            <div class="hero-section" id="hero-section">
+                <h1>How can I assist you today?</h1>
+                <p>Capture a note, ask a question, or summarize your thoughts.</p>
+                
+                <div class="suggested-prompts">
+                    <button class="prompt-card" data-prompt="Analyze this code for errors">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Analyze code</span>
+                    </button>
+                    <button class="prompt-card" data-prompt="Help me brainstorm ideas for a new project">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <span>Brainstorm</span>
+                    </button>
+                    <button class="prompt-card" data-prompt="Summarize this text briefly">
+                        <i class="fa-solid fa-file-lines"></i>
+                        <span>Summarize</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="messages-container" id="messages-container" style="display: none;">
+                <!-- Chat messages will be injected here -->
+            </div>
+        </main>
+
+        <footer class="input-area-container">
+            <div class="input-wrapper">
+                <input type="text" id="user-input" placeholder="Type your message or thought..." autocomplete="off">
+                <button class="send-btn" id="send-btn" aria-label="Send">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </footer>
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
